@@ -131,8 +131,6 @@ Ainda tenho muito a aprender, mas estou disposto a encarar os desafios e aprovei
 
 Sinta-se à vontade para explorar meus projetos e acompanhar minha evolução!
 
-<img src="https://media.tenor.com/22_Ltny6GkQAAAAM/mario-day.gif" width="250" alt="Mario">
-
 *"Ainda não sou especialista, mas o GitHub vai ouvir falar de mim!"* 😎
 
 <img src="https://media.tenor.com/RUKQWE0MJE4AAAAm/road-sign-roadtrip.webp" width="300" alt="Placa de estrada em viagem">
