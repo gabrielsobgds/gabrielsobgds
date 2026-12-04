@@ -18,7 +18,6 @@
 
 </div>
 
----
 
 ## 😬 Sobre mim
 
