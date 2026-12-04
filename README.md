@@ -89,8 +89,6 @@ O problema é que o Linux parece ter decidido que eu preciso aprender tudo na ma
 
 <img src="https://media.tenor.com/NeJfHqkmdMIAAAAm/tux-linux-penguin.webp" width="120" alt="Tux, mascote do Linux">
 
-<img src="https://media1.tenor.com/m/enLBClxEcWMAAAAC/spongebob-technology.gif" width="350" alt="Patrick tentando entender tecnologia">
-
 *"Eu escolhi o Linux. O Linux ainda está decidindo se me aceita."* 😂
 
 </div>
@@ -117,7 +115,7 @@ Meu grande objetivo é conquistar minha independência financeira, realizar minh
 
 <div align="center">
 
-<img src="https://media.tenor.com/zv3fCtIbS34AAAA1/destroy-pc-destroy.webp" width="250" alt="Destruindo o computador">
+<img src="https://media1.tenor.com/m/enLBClxEcWMAAAAC/spongebob-technology.gif" width="350" alt="Patrick tentando entender tecnologia">
 
 *"Calma, Bill Gates... um dia eu chego lá!"* 😂💰
 
