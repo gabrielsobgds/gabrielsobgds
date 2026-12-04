@@ -19,7 +19,7 @@
 </div>
 
 
-## 😬 Sobre mim
+## 😬 atualmente
 
 - 🎓 Atualmente cursando **Engenharia de Software**.
 - ☕ Estudando **Java** e buscando evoluir cada vez mais na programação.
@@ -62,7 +62,7 @@ Algumas pessoas que acompanho e que me ajudam nessa jornada:
 
 ---
 
-## 😂 Um pouco sobre o Gabriel
+## 😂 sobre mim
 
 Porque ninguém vive só de código, né?
 
