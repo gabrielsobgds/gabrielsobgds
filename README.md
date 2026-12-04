@@ -1,12 +1,16 @@
-# 👋 Olá, seja bem-vindo(a) ao meu GitHub!
+<div align="center">
+  
+#  👍️ Olá, seja bem-vindo(a) ao meu GitHub! 💻
+
+</div>
 
 <div align="center">
 
-# Gabriel 💻
+# 🤓Gabriel🤓
 
 ### 🎓 Estudante de Engenharia de Software | Desenvolvedor em formação
 
-☕ Transformando café em código e bugs em aprendizado! 🚀
+☕ Transformando café em código e bugs em aprendizado! 
 
 <img src="https://media.tenor.com/2fXbn6Xtt0UAAAAM/software-software-development.gif" width="350" alt="Desenvolvimento de software">
 
@@ -16,7 +20,7 @@
 
 ---
 
-## 🧑‍💻 Sobre mim
+## 😬 Sobre mim
 
 - 🎓 Atualmente cursando **Engenharia de Software**.
 - ☕ Estudando **Java** e buscando evoluir cada vez mais na programação.
@@ -46,6 +50,8 @@ Algumas pessoas que acompanho e que me ajudam nessa jornada:
 - 🎥 Jovem Tranquilão
 - ☕ Loiane Groner
 - 💻 Fernanda Kipper
+- 👨‍🏫 Gustavo Guanabara
+- 🖱️ Giuliana Bezerra
 
 <div align="center">
 
@@ -69,7 +75,7 @@ Porque ninguém vive só de código, né?
 
 <div align="center">
 
-### 🦇 Meu herói favorito
+### 🦇
 
 <img src="https://media.tenor.com/IcKbm9ykMlgAAAA1/batman-sad.webp" width="180" alt="Batman triste">
 
@@ -83,8 +89,6 @@ Porque ninguém vive só de código, né?
 
 Recentemente resolvi trocar de sistema operacional e entrar no mundo Linux.
 
-O problema é que o Linux parece ter decidido que eu preciso aprender tudo na marra. 😂
-
 <div align="center">
 
 <img src="https://media.tenor.com/NeJfHqkmdMIAAAAm/tux-linux-penguin.webp" width="120" alt="Tux, mascote do Linux">
@@ -97,6 +101,8 @@ O problema é que o Linux parece ter decidido que eu preciso aprender tudo na ma
 
 ## 💻 Minha relação com a tecnologia
 
+Sempre tento ser autodidata na prática — quando o código trava, pesquiso em fóruns, troco ideia em grupos de programadores no Discord e também procuro respostas nos livros. No momento, estou lendo **Use a Cabeça Java – 3ª Edição: guia do aprendiz para programação no mundo real** 📚.
+
 <div align="center">
 
 <img src="https://media.tenor.com/iTzUqnWVKdsAAAAm/confused-cute.webp" width="250" alt="Patrick confuso">
@@ -104,8 +110,6 @@ O problema é que o Linux parece ter decidido que eu preciso aprender tudo na ma
 *"Primeiro eu fico confuso... depois o computador que fica em perigo!"* 🤡😂
 
 </div>
-
----
 
 ## 🎯 Meus objetivos
 
@@ -121,9 +125,11 @@ Meu grande objetivo é conquistar minha independência financeira, realizar minh
 
 </div>
 
-Ainda tenho muito a aprender, mas estou disposto a encarar os desafios e aproveitar cada etapa dessa jornada.
+<div align="center">
+  
+**Ainda tenho muito a aprender, mas estou disposto a encarar os desafios e aproveitar cada etapa dessa jornada.**
 
----
+</div>
 
 <div align="center">
 
